@@ -1,0 +1,19 @@
+<suite name="Suite">
+  <test name="TestngAnnotations.xml">
+    <classes>
+     
+      <class name="testng.AnnotationsDemo"/>
+    </classes>
+  </test>
+  
+  
+  
+  <test name="TestngAnnotations.xml1">
+    <classes>
+      <class name="testng.AnnotationsDemo2"/>
+ 
+    </classes>
+  </test>
+  
+  
+</suite>
